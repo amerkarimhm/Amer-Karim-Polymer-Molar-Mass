@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-polymer-molar-mass",
+  "version": "1.0.0",
+  "description": "Repeat-unit molar mass and degree of polymerisation for the common polymers - an Arabic chemistry study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "polymer", "molar mass", "degree of polymerisation", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
